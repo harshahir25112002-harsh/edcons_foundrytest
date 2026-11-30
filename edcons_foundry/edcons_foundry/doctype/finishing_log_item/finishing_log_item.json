@@ -8,7 +8,7 @@
  "field_order": [
   "worker",
   "worker_name",
-  "process",
+  "finishing_process",
   "item_code",
   "item_name",
   "work_order",
@@ -41,7 +41,7 @@
    "read_only": 1
   },
   {
-   "fieldname": "process",
+   "fieldname": "finishing_process",
    "fieldtype": "Select",
    "label": "Process",
    "options": "Grinding\nFettling\nFinishing\nPainting",

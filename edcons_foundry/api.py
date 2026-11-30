@@ -83,7 +83,7 @@ def trace_heat(heat):
 			order_by="work_order, sequence_id, creation"),
 		"shot_blast": _rows("Shot Blast Log", "Shot Blast Item", ("item_code", "work_order", "nos", "rejected_nos"), heat),
 		"finishing": _rows("Finishing Log", "Finishing Log Item",
-			("worker_name", "process", "item_code", "finished_nos", "rejected_nos", "actual_weight", "weight_flag"), heat),
+			("worker_name", "finishing_process", "item_code", "finished_nos", "rejected_nos", "actual_weight", "weight_flag"), heat),
 		"inspection": _rows("Visual Inspection", "Visual Inspection Item", ("item_code", "qty_checked", "total_rejected", "ok_qty"), heat),
 		"load_tests": _rows("Load Test Report", "Load Test Item", ("item_code", "standard", "required_load_kn", "applied_load_kn", "result"), heat),
 		"rejections": _rows("Rejection Report", "Rejection Item", ("item_code", "reason", "qty_nos", "weight_kg"), heat, ("stage",)),

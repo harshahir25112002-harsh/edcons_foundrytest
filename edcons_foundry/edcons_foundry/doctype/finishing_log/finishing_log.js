@@ -14,7 +14,7 @@ frappe.ui.form.on("Finishing Log", {
 	},
 });
 frappe.ui.form.on("Finishing Log Item", {
-	items_add(frm, cdt, cdn) { edcons_foundry.copy_previous_row(frm, cdt, cdn, ["worker", "process"]); },
+	items_add(frm, cdt, cdn) { edcons_foundry.copy_previous_row(frm, cdt, cdn, ["worker", "finishing_process"]); },
 	sample_weights: weigh, book_weight: weigh, finished_nos: weigh, rejected_nos: weigh,
 	items_remove: (frm) => frm.trigger("calc"),
 });

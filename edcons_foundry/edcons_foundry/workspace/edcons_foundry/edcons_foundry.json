@@ -1,0 +1,254 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"ef_hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Shortcuts</b></span>\", \"col\": 12}}, {\"id\": \"ef_sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Furnace Heat\", \"col\": 3}}, {\"id\": \"ef_sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sand Mix Log\", \"col\": 3}}, {\"id\": \"ef_sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Entry\", \"col\": 3}}, {\"id\": \"ef_sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rejection Report\", \"col\": 3}}, {\"id\": \"ef_hdr_2\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Foundry Operations & Masters</b></span>\", \"col\": 12}}, {\"id\": \"ef_card_1\", \"type\": \"card\", \"data\": {\"card_name\": \"Melting & Moulding\", \"col\": 4}}, {\"id\": \"ef_card_2\", \"type\": \"card\", \"data\": {\"card_name\": \"Finishing & Quality\", \"col\": 4}}, {\"id\": \"ef_card_3\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters & Setup\", \"col\": 4}}, {\"id\": \"ef_card_4\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-11-26 23:06:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "tool",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Edcons Foundry",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Melting & Moulding",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Furnace Heat",
+   "link_to": "Furnace Heat",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Furnace",
+   "link_to": "Furnace",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sand Mix Log",
+   "link_to": "Sand Mix Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Production Entry",
+   "link_to": "Production Entry",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Pouring Record",
+   "link_to": "Pouring Record",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Finishing & Quality",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 5,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Shot Blast Log",
+   "link_to": "Shot Blast Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Finishing Log",
+   "link_to": "Finishing Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Visual Inspection",
+   "link_to": "Visual Inspection",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Load Test Report",
+   "link_to": "Load Test Report",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Rejection Report",
+   "link_to": "Rejection Report",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Masters & Setup",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Pattern",
+   "link_to": "Pattern",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Pattern Inspection",
+   "link_to": "Pattern Inspection",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Rejection Reason",
+   "link_to": "Rejection Reason",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Sand Spec Limit",
+   "link_to": "Sand Spec Limit",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Foundry Operation Map",
+   "link_to": "Foundry Operation Map",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Foundry Settings",
+   "link_to": "Foundry Settings",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 2,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Heat Register",
+   "link_to": "Heat Register",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Rejection Analysis",
+   "link_to": "Rejection Analysis",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  }
+ ],
+ "modified": "2026-11-26 23:06:00.000000",
+ "modified_by": "Administrator",
+ "module": "Edcons Foundry",
+ "name": "Edcons Foundry",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "label": "Furnace Heat",
+   "link_to": "Furnace Heat",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Sand Mix Log",
+   "link_to": "Sand Mix Log",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Production Entry",
+   "link_to": "Production Entry",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Rejection Report",
+   "link_to": "Rejection Report",
+   "type": "DocType",
+   "color": "Grey",
+   "doc_view": "List"
+  }
+ ],
+ "title": "Edcons Foundry"
+}
+

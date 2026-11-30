@@ -46,7 +46,7 @@ function render($out, d) {
 		${step("Work Orders and Job Cards", table(d.job_cards, [["Job Card", (r) => link("Job Card", r.name)], ["Work Order", (r) => link("Work Order", r.work_order)],
 			["Operation", (r) => esc(r.operation)], ["Done", (r) => `${n(r.total_completed_qty)} / ${n(r.for_quantity)}`], ["Status", (r) => esc(r.status)]]))}
 		${step("4 · Shot Blast", table(d.shot_blast, [["Log", doc("Shot Blast Log")], ["Date", date], ["Item", (r) => esc(r.item_code)], ["Nos", (r) => r.nos], ["Rej", (r) => r.rejected_nos || 0]]))}
-		${step("5 · Finish", table(d.finishing, [["Log", doc("Finishing Log")], ["Date", date], ["Worker", (r) => esc(r.worker_name || "")], ["Process", (r) => esc(r.process || "")],
+		${step("5 · Finish", table(d.finishing, [["Log", doc("Finishing Log")], ["Date", date], ["Worker", (r) => esc(r.worker_name || "")], ["Process", (r) => esc(r.finishing_process || "")],
 			["Item", (r) => esc(r.item_code)], ["Finished", (r) => r.finished_nos], ["Rej", (r) => r.rejected_nos || 0], ["Avg wt", (r) => n(r.actual_weight, 2)], ["Weight", (r) => esc(r.weight_flag || "")]]))}
 		${step("6 · Inspect", table(d.inspection, [["Inspection", doc("Visual Inspection")], ["Date", date], ["Item", (r) => esc(r.item_code)], ["Checked", (r) => r.qty_checked], ["Rejected", (r) => r.total_rejected], ["OK", (r) => r.ok_qty]]))}
 		${step("7 · Load Test", table(d.load_tests, [["Report", doc("Load Test Report")], ["Date", date], ["Item", (r) => esc(r.item_code)], ["Standard", (r) => esc(r.standard || "")],
