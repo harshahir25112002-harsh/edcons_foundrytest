@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "creation": "2026-01-01 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Child",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "pattern_name",
+  "markings",
+  "heat_no",
+  "pattern_condition",
+  "pattern_checked_by",
+  "in_gates",
+  "core_print",
+  "key_hole",
+  "core_box",
+  "grade",
+  "load_class",
+  "badges_ok",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "pattern_name",
+   "fieldtype": "Link",
+   "label": "Pattern",
+   "options": "Pattern",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "markings",
+   "fieldtype": "Data",
+   "label": "Markings"
+  },
+  {
+   "fieldname": "heat_no",
+   "fieldtype": "Link",
+   "label": "Heat No",
+   "options": "Furnace Heat"
+  },
+  {
+   "fieldname": "pattern_condition",
+   "fieldtype": "Select",
+   "label": "Pattern Condition",
+   "options": "\nOK\nNot OK",
+   "in_list_view": 1,
+   "default": "OK"
+  },
+  {
+   "fieldname": "pattern_checked_by",
+   "fieldtype": "Data",
+   "label": "Checked By"
+  },
+  {
+   "fieldname": "in_gates",
+   "fieldtype": "Check",
+   "label": "In Gates OK",
+   "in_list_view": 1,
+   "default": "1"
+  },
+  {
+   "fieldname": "core_print",
+   "fieldtype": "Check",
+   "label": "Core Print OK",
+   "default": "1"
+  },
+  {
+   "fieldname": "key_hole",
+   "fieldtype": "Check",
+   "label": "Key Hole OK",
+   "default": "1"
+  },
+  {
+   "fieldname": "core_box",
+   "fieldtype": "Check",
+   "label": "Core Box OK",
+   "default": "1"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade"
+  },
+  {
+   "fieldname": "load_class",
+   "fieldtype": "Data",
+   "label": "Load Class"
+  },
+  {
+   "fieldname": "badges_ok",
+   "fieldtype": "Check",
+   "label": "Badges per Drawing",
+   "default": "1"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks"
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Edcons Foundry",
+ "name": "Hand Moulding Checklist Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "ASC",
+ "states": []
+}

@@ -7,6 +7,7 @@
  "engine": "InnoDB",
  "field_order": [
   "batch_no",
+  "machine",
   "batch_time",
   "bentonite_kg",
   "coal_dust_kg",
@@ -30,6 +31,13 @@
    "label": "Batch No.",
    "in_list_view": 1,
    "columns": 1
+  },
+  {
+   "fieldname": "machine",
+   "fieldtype": "Data",
+   "label": "Machine",
+   "in_list_view": 1,
+   "columns": 2
   },
   {
    "fieldname": "batch_time",

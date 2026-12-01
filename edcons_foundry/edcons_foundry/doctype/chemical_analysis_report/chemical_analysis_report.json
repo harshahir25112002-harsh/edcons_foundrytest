@@ -1,0 +1,209 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-01-01 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "heat",
+  "date",
+  "sample_no",
+  "grade",
+  "section_chem",
+  "c_pct",
+  "si_pct",
+  "mn_pct",
+  "col_b1",
+  "s_pct",
+  "p_pct",
+  "mg_pct",
+  "col_b2",
+  "cr_pct",
+  "cu_pct",
+  "ce_pct",
+  "section_mech",
+  "microstructure",
+  "tensile_strength",
+  "hardness",
+  "section_result",
+  "result",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Series",
+   "label": "Series",
+   "options": "CAR-.YYYY.-"
+  },
+  {
+   "fieldname": "heat",
+   "fieldtype": "Link",
+   "label": "Furnace Heat",
+   "options": "Furnace Heat",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sample_no",
+   "fieldtype": "Data",
+   "label": "Sample No"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section_chem",
+   "fieldtype": "Section Break",
+   "label": "Chemical Analysis (%)"
+  },
+  {
+   "fieldname": "c_pct",
+   "fieldtype": "Float",
+   "label": "Carbon (C%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "si_pct",
+   "fieldtype": "Float",
+   "label": "Silicon (Si%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "mn_pct",
+   "fieldtype": "Float",
+   "label": "Manganese (Mn%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "col_b1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "s_pct",
+   "fieldtype": "Float",
+   "label": "Sulphur (S%)",
+   "precision": "4"
+  },
+  {
+   "fieldname": "p_pct",
+   "fieldtype": "Float",
+   "label": "Phosphorus (P%)",
+   "precision": "4"
+  },
+  {
+   "fieldname": "mg_pct",
+   "fieldtype": "Float",
+   "label": "Magnesium (Mg%)",
+   "precision": "4"
+  },
+  {
+   "fieldname": "col_b2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cr_pct",
+   "fieldtype": "Float",
+   "label": "Chromium (Cr%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "cu_pct",
+   "fieldtype": "Float",
+   "label": "Copper (Cu%)",
+   "precision": "3"
+  },
+  {
+   "fieldname": "ce_pct",
+   "fieldtype": "Float",
+   "label": "Carbon Equivalent (CE%)",
+   "read_only": 1,
+   "precision": "3"
+  },
+  {
+   "fieldname": "section_mech",
+   "fieldtype": "Section Break",
+   "label": "Mechanical Properties"
+  },
+  {
+   "fieldname": "microstructure",
+   "fieldtype": "Select",
+   "label": "Microstructure",
+   "options": "\nFerrite\nPearlite\nFerrite + Pearlite\nMartensitic",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "tensile_strength",
+   "fieldtype": "Float",
+   "label": "Tensile Strength (MPa)"
+  },
+  {
+   "fieldname": "hardness",
+   "fieldtype": "Float",
+   "label": "Hardness (BHN)"
+  },
+  {
+   "fieldname": "section_result",
+   "fieldtype": "Section Break",
+   "label": "Result"
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": "\nOK\nNot OK",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "is_submittable": 0,
+ "links": [],
+ "modified": "2026-01-01 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Edcons Foundry",
+ "name": "Chemical Analysis Report",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Quality Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "date",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

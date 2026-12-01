@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\": \"ef001\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Shop Floor</b></span>\", \"col\": 12}}, {\"id\": \"ef002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shop Floor\", \"col\": 3}}, {\"id\": \"ef003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Heat Traceability\", \"col\": 3}}, {\"id\": \"ef004\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Heat\", \"col\": 3}}, {\"id\": \"ef005\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Production Entry\", \"col\": 3}}, {\"id\": \"ef006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Heats Today\", \"col\": 3}}, {\"id\": \"ef007\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Castings Poured Today\", \"col\": 3}}, {\"id\": \"ef008\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Castings Rejected Today\", \"col\": 3}}, {\"id\": \"ef009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sand Batches Out of Spec Today\", \"col\": 3}}, {\"id\": \"ef010\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Daily logs by stage</b></span>\", \"col\": 12}}, {\"id\": \"ef011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Furnace Heat\", \"col\": 3}}, {\"id\": \"ef012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sand Mix Log\", \"col\": 3}}, {\"id\": \"ef013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Entry\", \"col\": 3}}, {\"id\": \"ef014\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shot Blast Log\", \"col\": 3}}, {\"id\": \"ef015\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Finishing Log\", \"col\": 3}}, {\"id\": \"ef016\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Visual Inspection\", \"col\": 3}}, {\"id\": \"ef017\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Load Test Report\", \"col\": 3}}, {\"id\": \"ef018\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rejection Report\", \"col\": 3}}, {\"id\": \"ef019\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports and masters</b></span>\", \"col\": 12}}, {\"id\": \"ef020\", \"type\": \"card\", \"data\": {\"card_name\": \"Melting\", \"col\": 3}}, {\"id\": \"ef021\", \"type\": \"card\", \"data\": {\"card_name\": \"Moulding and Finishing\", \"col\": 3}}, {\"id\": \"ef022\", \"type\": \"card\", \"data\": {\"card_name\": \"Quality and Lab\", \"col\": 3}}, {\"id\": \"ef023\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters and Setup\", \"col\": 3}}]",
+ "content": "[{\"id\": \"ef001\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Shop Floor</b></span>\", \"col\": 12}}, {\"id\": \"ef002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shop Floor\", \"col\": 3}}, {\"id\": \"ef003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Heat Traceability\", \"col\": 3}}, {\"id\": \"ef004\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Heat\", \"col\": 3}}, {\"id\": \"ef005\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"New Production Entry\", \"col\": 3}}, {\"id\": \"ef006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Heats Today\", \"col\": 3}}, {\"id\": \"ef007\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Castings Poured Today\", \"col\": 3}}, {\"id\": \"ef008\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Castings Rejected Today\", \"col\": 3}}, {\"id\": \"ef009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sand Batches Out of Spec Today\", \"col\": 3}}, {\"id\": \"ef009b\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Breakdowns\", \"col\": 3}}, {\"id\": \"ef010\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Daily logs by stage</b></span>\", \"col\": 12}}, {\"id\": \"ef011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Furnace Heat\", \"col\": 3}}, {\"id\": \"ef012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sand Mix Log\", \"col\": 3}}, {\"id\": \"ef013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Production Entry\", \"col\": 3}}, {\"id\": \"ef014\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Shot Blast Log\", \"col\": 3}}, {\"id\": \"ef015\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Finishing Log\", \"col\": 3}}, {\"id\": \"ef016\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Visual Inspection\", \"col\": 3}}, {\"id\": \"ef017\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Load Test Report\", \"col\": 3}}, {\"id\": \"ef018\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Rejection Report\", \"col\": 3}}, {\"id\": \"ef019\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports and masters</b></span>\", \"col\": 12}}, {\"id\": \"ef020\", \"type\": \"card\", \"data\": {\"card_name\": \"Melting\", \"col\": 3}}, {\"id\": \"ef021\", \"type\": \"card\", \"data\": {\"card_name\": \"Moulding and Finishing\", \"col\": 3}}, {\"id\": \"ef022\", \"type\": \"card\", \"data\": {\"card_name\": \"Quality and Lab\", \"col\": 3}}, {\"id\": \"ef023\", \"type\": \"card\", \"data\": {\"card_name\": \"Masters and Setup\", \"col\": 3}}, {\"id\": \"ef024\", \"type\": \"card\", \"data\": {\"card_name\": \"Maintenance & Energy\", \"col\": 3}}, {\"id\": \"ef025\", \"type\": \"card\", \"data\": {\"card_name\": \"Checklists & Management Reports\", \"col\": 3}}]",
  "creation": "2026-11-26 18:00:00.000000",
  "custom_blocks": [],
  "docstatus": 0,
@@ -224,6 +224,166 @@
    "is_query_report": 0,
    "onboard": 0,
    "dependencies": ""
+  },
+  {
+   "type": "Card Break",
+   "label": "Maintenance & Energy",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 6,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Machine Breakdown Log",
+   "link_to": "Machine Breakdown Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Meter Reading",
+   "link_to": "Meter Reading",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Preventive Maintenance Schedule",
+   "link_to": "Preventive Maintenance Schedule",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Weekly Maintenance Log",
+   "link_to": "Weekly Maintenance Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Maintenance Spare Part",
+   "link_to": "Maintenance Spare Part",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Machine Breakdown Summary",
+   "link_to": "Machine Breakdown Summary",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Checklists & Management Reports",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 10,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Chemical Analysis Report",
+   "link_to": "Chemical Analysis Report",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Hand Moulding Checklist",
+   "link_to": "Hand Moulding Checklist",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Moulding Machine Checklist",
+   "link_to": "Moulding Machine Checklist",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Labour Chart",
+   "link_to": "Labour Chart",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "In House Test Report",
+   "link_to": "In House Test Report",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Equipment Calibration Log",
+   "link_to": "Equipment Calibration Log",
+   "link_type": "DocType",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Monthly FAR Summary",
+   "link_to": "Monthly FAR Summary",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Order Position Report",
+   "link_to": "Order Position Report",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "First Line Inspection",
+   "link_to": "First Line Inspection",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Finishing Stock Report",
+   "link_to": "Finishing Stock Report",
+   "link_type": "Report",
+   "hidden": 0,
+   "is_query_report": 1,
+   "onboard": 0
   }
  ],
  "modified": "2026-11-26 18:00:00.000000",
@@ -246,6 +406,10 @@
   {
    "label": "Sand Batches Out of Spec Today",
    "number_card_name": "Sand Batches Out of Spec Today"
+  },
+  {
+   "label": "Open Breakdowns",
+   "number_card_name": "Open Breakdowns"
   }
  ],
  "owner": "Administrator",

@@ -20,8 +20,32 @@ const STAGES = [
 	{ dt: "Rejection Report", title: "Rejections", pr: "Reasons, stage and rejection %", who: "Quality" },
 ];
 const MORE = [
-	["Quality Inspection", "Raw material test PR 34"], ["Pattern", "Pattern list PR 48"], ["Furnace", "Furnaces and lining"],
-	["Rejection Reason", "Defect master"], ["Work Order", "Open Work Orders"], ["Job Card", "Job Cards"],
+	["Chemical Analysis Report", "Spectro & mechanical test"],
+	["Machine Breakdown Log", "Daily breakdown sheet PR 23"],
+	["Meter Reading", "Main & Furnace VCB PR 27/28"],
+	["Preventive Maintenance Schedule", "Machine PM plan PR 24"],
+	["Moulding Machine Checklist", "Shot log PR 3"],
+	["Hand Moulding Checklist", "Daily pattern check PR 6"],
+	["Labour Chart", "Daily worker chart PR 7"],
+	["In House Test Report", "Raw material test PR 34"],
+	["Equipment Calibration Log", "Lab calibration records"],
+	["Maintenance Spare Part", "Critical spare parts PR 26"],
+	["Weekly Maintenance Log", "Contractor log PR 25"],
+	["Pattern", "Pattern list PR 48"],
+	["Furnace", "Furnaces and lining"],
+	["Rejection Reason", "Defect master"],
+	["Work Order", "Open Work Orders"],
+	["Job Card", "Job Cards"],
+];
+
+const REPORTS = [
+	["Monthly FAR Summary", "PR 9 — Monthly charging & FAR"],
+	["Order Position Report", "PR 8 — Item casting vs order"],
+	["First Line Inspection", "PR 17 — Day/Night cast & rejection"],
+	["Finishing Stock Report", "PR 18 — Unfinished vs finished stock"],
+	["Machine Breakdown Summary", "Downtime by equipment"],
+	["Heat Register", "All heats register"],
+	["Rejection Analysis", "Rejection by reason & stage"],
 ];
 
 class ShopFloorHub {
@@ -36,7 +60,11 @@ class ShopFloorHub {
 			<div class="ef-wrap ef-drafts"></div>
 			<div class="ef-section">${__("Latest heats")}</div>
 			<div class="ef-wrap ef-heats"></div>
-			<div class="ef-section">${__("Masters and standard documents")}</div>
+			<div class="ef-section">${__("Recent breakdowns")}</div>
+			<div class="ef-wrap ef-breakdowns"></div>
+			<div class="ef-section">${__("Reports")}</div>
+			<div class="ef-stages ef-reports"></div>
+			<div class="ef-section">${__("Maintenance, Lab, Checklists & Masters")}</div>
 			<div class="ef-stages ef-more"></div>
 		</div>`).appendTo(page.main);
 		this.make_search();
@@ -71,6 +99,15 @@ class ShopFloorHub {
 		STAGES.forEach((s) => frappe.model.can_read(s.dt) && $s.append(card(s.dt, s.title, s.pr, s.who, true)));
 		const $m = this.$b.find(".ef-more");
 		MORE.forEach(([dt, pr]) => frappe.model.can_read(dt) && $m.append(card(dt, dt, pr, null, false)));
+		const $r = this.$b.find(".ef-reports");
+		REPORTS.forEach(([rpt, pr]) => {
+			const $c = $(`<div class="ef-stage">
+				<h4>${__(rpt)}</h4><div class="pr">${__(pr)}</div>
+				<div class="acts"><button class="btn btn-default ef-btn ef-open">${__("Open Report")}</button></div>
+			</div>`);
+			$c.find(".ef-open").on("click", () => frappe.set_route("query-report", rpt));
+			$r.append($c);
+		});
 	}
 	load() {
 		frappe.call("edcons_foundry.api.get_hub_data").then(({ message: d }) => d && this.render(d));
@@ -86,6 +123,9 @@ class ShopFloorHub {
 			kpi(n(k.rejection_pct, 1) + "%", __("Rejection ({0} pcs)", [n(k.rejected)]), k.rejection_pct > 5),
 			kpi(n(k.sand_out_of_spec), __("Sand batches out of spec"), k.sand_out_of_spec > 0),
 			kpi(n(k.weight_alerts), __("Casting weight alerts"), k.weight_alerts > 0),
+			kpi(n(k.open_breakdowns), __("Open breakdowns"), k.open_breakdowns > 0),
+			kpi(n(k.pm_overdue), __("PM tasks pending this month"), k.pm_overdue > 0),
+			kpi(n(k.meter_kwh_today), __("VCB kWh today")),
 		].join(""));
 		const esc = frappe.utils.escape_html;
 		const link = (dt, name) => `<a href="/app/${frappe.router.slug(dt)}/${encodeURIComponent(name)}">${esc(name)}</a>`;
@@ -103,5 +143,12 @@ class ShopFloorHub {
 				<td>${n(h.yield_pct, 1)}</td><td>${esc(h.chemistry_status || "")}</td>
 				<td><a href="/app/heat-trace/${encodeURIComponent(h.name)}">${__("Trace")}</a></td></tr>`).join("")}
 			</tbody></table>` : `<div class="ef-empty">${__("No heats yet.")}</div>`);
+		const bds = d.recent_breakdowns || [];
+		this.$b.find(".ef-breakdowns").html(bds.length ? `<table class="ef-table"><thead><tr>
+			<th>${__("Log")}</th><th>${__("Date")}</th><th>${__("Equipment")}</th><th>${__("Downtime (h)")}</th><th>${__("Status")}</th></tr></thead><tbody>
+			${bds.map((b) => `<tr><td>${link("Machine Breakdown Log", b.name)}</td>
+				<td>${frappe.datetime.str_to_user(b.date)}</td><td>${esc(b.equipment || "")}</td>
+				<td>${n(b.downtime_hours, 2)}</td><td><span class="indicator-pill ${b.status === "Closed" ? "green" : "red"}">${esc(b.status)}</span></td></tr>`).join("")}
+			</tbody></table>` : `<div class="ef-empty">${__("No breakdowns logged.")}</div>`);
 	}
 }

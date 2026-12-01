@@ -36,6 +36,26 @@ def get_hub_data():
 		fields=["name", "posting_date", "shift", "furnace", "grade", "total_charge_kg", "kwh_per_tonne",
 			"poured_nos", "yield_pct", "chemistry_status", "docstatus"],
 		order_by="creation desc", limit=8)
+
+	# Maintenance & Energy KPIs (safe fallbacks if tables not yet migrated)
+	open_breakdowns = 0
+	recent_breakdowns = []
+	if frappe.db.exists("DocType", "Machine Breakdown Log"):
+		open_breakdowns = frappe.db.count("Machine Breakdown Log", {"status": ["in", ["Open", "In Progress"]]})
+		recent_breakdowns = frappe.get_all("Machine Breakdown Log",
+			fields=["name", "date", "equipment", "status", "downtime_hours"],
+			order_by="date desc, creation desc", limit=5)
+
+	pm_overdue = 0
+	if frappe.db.exists("DocType", "PM Schedule Item"):
+		month_col = ["jan_done","feb_done","mar_done","apr_done","may_done","jun_done",
+			"jul_done","aug_done","sep_done","oct_done","nov_done","dec_done"][cint(d[5:7]) - 1]
+		pm_overdue = frappe.db.count("PM Schedule Item", {month_col: 0})
+
+	meter_kwh_today = 0
+	if frappe.db.exists("DocType", "Meter Reading"):
+		meter_kwh_today = _sum("Meter Reading", "kwh_consumed", {"date": d})
+
 	return {
 		"kpis": {
 			"heats": heats, "melt_kg": melt,
@@ -45,9 +65,13 @@ def get_hub_data():
 			"rejected": rej, "rejection_pct": rej / cast_nos * 100 if cast_nos else 0,
 			"sand_out_of_spec": sand_bad,
 			"weight_alerts": _sum("Finishing Log", "weight_alerts", {"posting_date": d, "docstatus": ["<", 2]}),
+			"open_breakdowns": open_breakdowns,
+			"pm_overdue": pm_overdue,
+			"meter_kwh_today": meter_kwh_today,
 		},
 		"drafts": drafts[:15],
 		"recent_heats": recent_heats,
+		"recent_breakdowns": recent_breakdowns,
 	}
 
 

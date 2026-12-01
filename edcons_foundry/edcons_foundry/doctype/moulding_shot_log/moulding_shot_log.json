@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "creation": "2026-01-01 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Child",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sl_no",
+  "time",
+  "top_condition",
+  "bottom_condition",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "sl_no",
+   "fieldtype": "Int",
+   "label": "Sl No",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "label": "Time",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "top_condition",
+   "fieldtype": "Select",
+   "label": "Top",
+   "options": "\nOK\nRejected",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "bottom_condition",
+   "fieldtype": "Select",
+   "label": "Bottom",
+   "options": "\nOK\nRejected",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks",
+   "columns": 3
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-01 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Edcons Foundry",
+ "name": "Moulding Shot Log",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "sl_no",
+ "sort_order": "ASC",
+ "states": []
+}
