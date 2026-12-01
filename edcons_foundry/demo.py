@@ -9,10 +9,28 @@ from frappe import _
 from frappe.utils import add_days, today
 
 
+def _get_default_hsn():
+	if not frappe.db.exists("DocType", "GST HSN Code"):
+		return "73251000"
+	# Prefer a cast iron / foundry HSN if present, otherwise any existing 6/8-digit HSN
+	hsn = (
+		frappe.db.get_value("GST HSN Code", {"name": ["like", "7325%"]}, "name")
+		or frappe.db.get_value("GST HSN Code", {"name": ["like", "72%"]}, "name")
+		or frappe.db.get_value("GST HSN Code", {}, "name")
+	)
+	if not hsn:
+		try:
+			frappe.get_doc({"doctype": "GST HSN Code", "hsn_code": "73251000", "description": "Cast articles of iron or steel"}).insert(ignore_permissions=True)
+			hsn = "73251000"
+		except Exception:
+			hsn = "732510"
+	return hsn
+
+
 def _ensure_item(item_code, item_name, item_group="All Item Groups", stock_uom="Nos", is_stock=1, extra=None):
 	if frappe.db.exists("Item", item_code):
 		return item_code
-	doc = frappe.get_doc({
+	fields = {
 		"doctype": "Item",
 		"item_code": item_code,
 		"item_name": item_name,
@@ -20,7 +38,10 @@ def _ensure_item(item_code, item_name, item_group="All Item Groups", stock_uom="
 		"stock_uom": stock_uom if frappe.db.exists("UOM", stock_uom) else "Nos",
 		"is_stock_item": is_stock,
 		**(extra or {}),
-	})
+	}
+	if frappe.get_meta("Item").has_field("gst_hsn_code") and not fields.get("gst_hsn_code"):
+		fields["gst_hsn_code"] = _get_default_hsn()
+	doc = frappe.get_doc(fields)
 	doc.flags.ignore_mandatory = True
 	doc.insert(ignore_permissions=True)
 	return item_code
