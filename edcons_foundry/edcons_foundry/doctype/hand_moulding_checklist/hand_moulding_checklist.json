@@ -17,9 +17,12 @@
  "fields": [
   {
    "fieldname": "naming_series",
-   "fieldtype": "Series",
+   "fieldtype": "Select",
    "label": "Series",
-   "options": "HMC-.YYYY.-"
+   "options": "HMC-.YYYY.-",
+   "default": "HMC-.YYYY.-",
+   "reqd": 1,
+   "print_hide": 1
   },
   {
    "fieldname": "date",

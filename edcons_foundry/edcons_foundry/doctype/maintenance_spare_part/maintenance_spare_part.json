@@ -22,9 +22,12 @@
  "fields": [
   {
    "fieldname": "naming_series",
-   "fieldtype": "Series",
+   "fieldtype": "Select",
    "label": "Series",
-   "options": "MSP-.####"
+   "options": "MSP-.####",
+   "default": "MSP-.####",
+   "reqd": 1,
+   "print_hide": 1
   },
   {
    "fieldname": "item_name",

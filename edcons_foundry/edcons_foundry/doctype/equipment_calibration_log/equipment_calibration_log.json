@@ -21,9 +21,12 @@
  "fields": [
   {
    "fieldname": "naming_series",
-   "fieldtype": "Series",
+   "fieldtype": "Select",
    "label": "Series",
-   "options": "ECL-.YYYY.-"
+   "options": "ECL-.YYYY.-",
+   "default": "ECL-.YYYY.-",
+   "reqd": 1,
+   "print_hide": 1
   },
   {
    "fieldname": "equipment_name",

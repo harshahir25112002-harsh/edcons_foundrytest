@@ -23,9 +23,12 @@
  "fields": [
   {
    "fieldname": "naming_series",
-   "fieldtype": "Series",
+   "fieldtype": "Select",
    "label": "Series",
-   "options": "MR-.YYYY.-"
+   "options": "MR-.YYYY.-",
+   "default": "MR-.YYYY.-",
+   "reqd": 1,
+   "print_hide": 1
   },
   {
    "fieldname": "date",

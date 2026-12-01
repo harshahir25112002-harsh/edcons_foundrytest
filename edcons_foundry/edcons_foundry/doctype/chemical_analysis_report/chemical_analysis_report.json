@@ -35,9 +35,12 @@
  "fields": [
   {
    "fieldname": "naming_series",
-   "fieldtype": "Series",
+   "fieldtype": "Select",
    "label": "Series",
-   "options": "CAR-.YYYY.-"
+   "options": "CAR-.YYYY.-",
+   "default": "CAR-.YYYY.-",
+   "reqd": 1,
+   "print_hide": 1
   },
   {
    "fieldname": "heat",
