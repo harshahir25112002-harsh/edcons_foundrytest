@@ -130,7 +130,7 @@
   {
    "fieldname": "ce_pct",
    "fieldtype": "Float",
-   "label": "Carbon Equivalent (CE%)",
+   "label": "Carbon Equivalent (CE %) \u2014 Auto",
    "read_only": 1,
    "precision": "3"
   },
@@ -164,7 +164,7 @@
   {
    "fieldname": "result",
    "fieldtype": "Select",
-   "label": "Result",
+   "label": "Lab Decision (OK / Not OK)",
    "options": "\nOK\nNot OK",
    "in_list_view": 1
   },

@@ -336,3 +336,4 @@ def load_demo_data():
 
 	frappe.db.commit()
 	return {"status": "success", "heat": heat.name, "message": _("Demo data loaded successfully! Refresh Shop Floor.")}
+

@@ -30,7 +30,7 @@
   {
    "fieldname": "top_condition",
    "fieldtype": "Select",
-   "label": "Top",
+   "label": "Top Box (Cope)",
    "options": "\nOK\nRejected",
    "in_list_view": 1,
    "columns": 2
@@ -38,7 +38,7 @@
   {
    "fieldname": "bottom_condition",
    "fieldtype": "Select",
-   "label": "Bottom",
+   "label": "Bottom Box (Drag)",
    "options": "\nOK\nRejected",
    "in_list_view": 1,
    "columns": 2

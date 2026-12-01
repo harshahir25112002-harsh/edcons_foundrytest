@@ -1,3 +1,4 @@
+import frappe
 from frappe.model.document import Document
 
 DEFAULT_PM_TASKS = [
@@ -12,6 +13,8 @@ DEFAULT_PM_TASKS = [
 
 class PreventiveMaintenanceSchedule(Document):
     def validate(self):
+        if self.year and (self.year < 2020 or self.year > 2100):
+            frappe.throw("Please enter a valid 4-digit Year (e.g. 2026).")
         if not self.pm_items:
             for idx, (task, freq) in enumerate(DEFAULT_PM_TASKS, start=1):
                 self.append("pm_items", {

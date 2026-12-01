@@ -1,11 +1,13 @@
 import frappe
 from frappe.model.document import Document
-from frappe.utils import time_diff_in_hours, nowtime
+from frappe.utils import nowtime
 
 class MachineBreakdownLog(Document):
     def validate(self):
-        self.calculate_downtime()
+        if self.status == "Closed" and not self.time_of_completion:
+            self.time_of_completion = nowtime()
         self.validate_times()
+        self.calculate_downtime()
 
     def calculate_downtime(self):
         if self.time_of_breakdown and self.time_of_completion:
@@ -19,7 +21,7 @@ class MachineBreakdownLog(Document):
 
     def validate_times(self):
         if (self.time_of_breakdown and self.time_of_completion
-                and self.time_of_breakdown > self.time_of_completion):
+                and str(self.time_of_breakdown) > str(self.time_of_completion)):
             frappe.throw("Time of Completion must be after Time of Breakdown.")
 
     def on_update(self):

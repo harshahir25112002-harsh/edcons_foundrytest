@@ -55,19 +55,19 @@
   {
    "fieldname": "kwh_reading",
    "fieldtype": "Float",
-   "label": "Current KWH Reading",
+   "label": "Current Meter Reading (kWh)",
    "reqd": 1
   },
   {
    "fieldname": "previous_reading",
    "fieldtype": "Float",
-   "label": "Previous Reading",
+   "label": "Previous Meter Reading (kWh)",
    "read_only": 1
   },
   {
    "fieldname": "kwh_consumed",
    "fieldtype": "Float",
-   "label": "KWH Consumed",
+   "label": "Units Consumed (kWh)",
    "read_only": 1,
    "in_list_view": 1
   },
@@ -80,7 +80,7 @@
   {
    "fieldname": "avg_kwh_per_tonne",
    "fieldtype": "Float",
-   "label": "Avg KWH / Heat",
+   "label": "Average Power per Heat (kWh)",
    "read_only": 1,
    "depends_on": "eval:doc.meter_type=='Furnace VCB'"
   },

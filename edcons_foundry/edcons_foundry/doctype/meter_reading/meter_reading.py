@@ -3,10 +3,14 @@ from frappe.model.document import Document
 
 class MeterReading(Document):
     def validate(self):
+        if (self.kwh_reading or 0) < 0:
+            frappe.throw("Current Meter Reading (kWh) cannot be negative.")
+        if self.no_of_heats and self.no_of_heats < 0:
+            frappe.throw("No. of Heats cannot be negative.")
         self.fetch_previous_reading()
         if self.previous_reading and (self.kwh_reading or 0) < self.previous_reading:
             frappe.throw(
-                f"Current KWH Reading ({self.kwh_reading}) cannot be less than Previous Reading ({self.previous_reading})."
+                f"Current Meter Reading ({self.kwh_reading}) cannot be less than Previous Meter Reading ({self.previous_reading})."
             )
         if self.meter_type == "Furnace VCB" and not self.no_of_heats and self.date:
             self.no_of_heats = frappe.db.count("Furnace Heat", {"posting_date": self.date, "docstatus": ["<", 2]})

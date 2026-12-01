@@ -47,7 +47,7 @@
   {
    "fieldname": "item_to_attend",
    "fieldtype": "Data",
-   "label": "Item to Attend",
+   "label": "Maintenance Task / Check Point",
    "in_list_view": 1,
    "reqd": 1,
    "columns": 4
@@ -63,62 +63,62 @@
   {
    "fieldname": "jan_done",
    "fieldtype": "Check",
-   "label": "Jan"
+   "label": "Jan Done"
   },
   {
    "fieldname": "feb_done",
    "fieldtype": "Check",
-   "label": "Feb"
+   "label": "Feb Done"
   },
   {
    "fieldname": "mar_done",
    "fieldtype": "Check",
-   "label": "Mar"
+   "label": "Mar Done"
   },
   {
    "fieldname": "apr_done",
    "fieldtype": "Check",
-   "label": "Apr"
+   "label": "Apr Done"
   },
   {
    "fieldname": "may_done",
    "fieldtype": "Check",
-   "label": "May"
+   "label": "May Done"
   },
   {
    "fieldname": "jun_done",
    "fieldtype": "Check",
-   "label": "Jun"
+   "label": "Jun Done"
   },
   {
    "fieldname": "jul_done",
    "fieldtype": "Check",
-   "label": "Jul"
+   "label": "Jul Done"
   },
   {
    "fieldname": "aug_done",
    "fieldtype": "Check",
-   "label": "Aug"
+   "label": "Aug Done"
   },
   {
    "fieldname": "sep_done",
    "fieldtype": "Check",
-   "label": "Sep"
+   "label": "Sep Done"
   },
   {
    "fieldname": "oct_done",
    "fieldtype": "Check",
-   "label": "Oct"
+   "label": "Oct Done"
   },
   {
    "fieldname": "nov_done",
    "fieldtype": "Check",
-   "label": "Nov"
+   "label": "Nov Done"
   },
   {
    "fieldname": "dec_done",
    "fieldtype": "Check",
-   "label": "Dec"
+   "label": "Dec Done"
   },
   {
    "fieldname": "jan_date",

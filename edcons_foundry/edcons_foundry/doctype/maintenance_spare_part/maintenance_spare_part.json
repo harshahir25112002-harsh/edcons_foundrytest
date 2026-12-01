@@ -48,7 +48,7 @@
   {
    "fieldname": "critical",
    "fieldtype": "Check",
-   "label": "Critical Spare",
+   "label": "Is Critical Spare?",
    "in_list_view": 1
   },
   {
@@ -58,12 +58,12 @@
   {
    "fieldname": "minimum_qty",
    "fieldtype": "Int",
-   "label": "Minimum Qty"
+   "label": "Minimum Stock Level"
   },
   {
    "fieldname": "current_qty",
    "fieldtype": "Int",
-   "label": "Current Qty in Stock"
+   "label": "Available Stock Qty"
   },
   {
    "fieldname": "unit",

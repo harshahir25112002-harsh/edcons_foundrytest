@@ -53,18 +53,18 @@
   {
    "fieldname": "equipment",
    "fieldtype": "Data",
-   "label": "Equipment / Machine",
+   "label": "Machine / Equipment Name",
    "reqd": 1
   },
   {
    "fieldname": "breakdown_details",
    "fieldtype": "Text",
-   "label": "Breakdown Details"
+   "label": "What Happened (Problem)"
   },
   {
    "fieldname": "reason",
    "fieldtype": "Text",
-   "label": "Reason / Root Cause"
+   "label": "Why It Happened (Root Cause)"
   },
   {
    "fieldname": "col_break1",
@@ -73,7 +73,7 @@
   {
    "fieldname": "repair_procedure",
    "fieldtype": "Text",
-   "label": "Repair Procedure"
+   "label": "How It Was Fixed"
   },
   {
    "fieldname": "time_of_completion",

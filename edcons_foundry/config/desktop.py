@@ -11,3 +11,4 @@ def get_data():
 			"label": _("Edcons Foundry"),
 		}
 	]
+

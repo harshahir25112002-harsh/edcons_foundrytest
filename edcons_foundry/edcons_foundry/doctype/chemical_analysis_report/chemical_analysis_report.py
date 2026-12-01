@@ -3,6 +3,10 @@ from frappe.model.document import Document
 
 class ChemicalAnalysisReport(Document):
     def validate(self):
+        for f in ["c_pct","si_pct","mn_pct","s_pct","p_pct","mg_pct","cr_pct","cu_pct"]:
+            val = self.get(f)
+            if val is not None and (val < 0 or val > 100):
+                frappe.throw(f"Element percentage ({f}) must be between 0 and 100.")
         self.calculate_ce()
 
     def calculate_ce(self):

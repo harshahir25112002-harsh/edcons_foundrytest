@@ -6,6 +6,8 @@ class EquipmentCalibrationLog(Document):
     def validate(self):
         if self.calibration_date and not self.next_due_date:
             self.next_due_date = add_years(self.calibration_date, 1)
+        if self.calibration_date and self.next_due_date and str(self.next_due_date) < str(self.calibration_date):
+            frappe.throw("Next Due Date cannot be earlier than Calibration Date.")
         if self.next_due_date:
             days = date_diff(self.next_due_date, today())
             if days < 0:

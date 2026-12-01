@@ -32,13 +32,13 @@
   {
    "fieldname": "profile",
    "fieldtype": "Data",
-   "label": "Profile / Badge No",
+   "label": "Worker ID / Badge",
    "in_list_view": 1
   },
   {
    "fieldname": "mc_operator",
    "fieldtype": "Check",
-   "label": "MC Operator"
+   "label": "Moulding Machine"
   },
   {
    "fieldname": "crane_operator",

@@ -43,7 +43,7 @@
   {
    "fieldname": "pattern_condition",
    "fieldtype": "Select",
-   "label": "Pattern Condition",
+   "label": "Pattern OK?",
    "options": "\nOK\nNot OK",
    "in_list_view": 1,
    "default": "OK"
