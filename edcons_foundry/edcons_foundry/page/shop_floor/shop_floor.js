@@ -2,6 +2,19 @@ frappe.pages["shop-floor"].on_page_load = function (wrapper) {
 	const page = frappe.ui.make_app_page({ parent: wrapper, title: __("Shop Floor"), single_column: true });
 	page.set_primary_action(__("Refresh"), () => hub.load(), "refresh");
 	page.add_menu_item(__("Foundry Settings"), () => frappe.set_route("Form", "Foundry Settings"));
+	page.add_menu_item(__("Load Demo Data"), () => {
+		frappe.call({
+			method: "edcons_foundry.demo.load_demo_data",
+			freeze: true,
+			freeze_message: __("Loading Demo Data..."),
+			callback(r) {
+				if (r.message) {
+					frappe.show_alert({ message: r.message.message, indicator: "green" });
+					hub.load();
+				}
+			}
+		});
+	});
 	const hub = new ShopFloorHub(page);
 	wrapper.hub = hub;
 };
